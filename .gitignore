@@ -1,0 +1,13 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local working files
+*.tmp
+*.bak
+~$*
+
+# Optional large raw evidence
+*.mp4
+*.mov
+*.avi

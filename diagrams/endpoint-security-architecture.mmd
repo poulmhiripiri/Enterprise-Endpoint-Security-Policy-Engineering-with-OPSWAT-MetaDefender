@@ -1,0 +1,26 @@
+flowchart LR
+    subgraph Endpoints
+        W[Windows Endpoint]
+        L[Kali Linux Endpoint]
+        M[Mobile / BYOD Device]
+        U[USB Removable Media]
+    end
+
+    W --> A[MetaDefender Endpoint Agent]
+    L --> A
+    M --> A
+    U --> W
+
+    A --> P[OPSWAT MetaDefender IT Access Platform]
+
+    P --> AM[Advanced Malware Detection]
+    P --> DLP[Removable Media / DLP Policy]
+    P --> VM[Vulnerability Management]
+    P --> PM[Patch Management]
+    P --> AC[Application Control]
+    P --> TM[Threat Monitoring]
+    P --> R[Reports and Dashboards]
+
+    R --> SOC[SOC / Endpoint Security Team]
+    R --> INF[Infrastructure Team]
+    R --> GRC[GRC / Audit]

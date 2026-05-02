@@ -1,0 +1,10 @@
+flowchart TD
+    A[Define endpoint risk and policy requirement] --> B[Configure MetaDefender policy]
+    B --> C[Deploy agent to endpoint]
+    C --> D[Collect posture, CVE and threat data]
+    D --> E[Prioritise risk]
+    E --> F[Remediate: patch, uninstall, block or isolate]
+    F --> G[Rescan and validate]
+    G --> H[Report compliance status]
+    H --> I[Review exceptions and tune policy]
+    I --> A
